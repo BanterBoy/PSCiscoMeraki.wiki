@@ -1,7 +1,6 @@
----
-Name: Home
-About: Wiki home page for this project.
+***
+## Wiki home page for the CiscoMeraki project.
 
----
+***
 
 Welcome to the CiscoMeraki Module wiki!
