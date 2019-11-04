@@ -1,5 +1,3 @@
-# Get-MerakiNetworks
-
 ## SYNOPSIS
 
 Short function to provide details for an access policy configured on a specific network ID. Only valid for MS networks.
