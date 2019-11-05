@@ -29,7 +29,7 @@ After enabling the API, go to the **my profile** page to generate an API key. Th
 
 ## EXAMPLE
 
-    Get-MerakiNetworks -ApiKey APIKeyGoesHere -NetworkID NetIDGoesHere
+    Get-MerakiAccessPolicy -ApiKey APIKeyGoesHere -NetworkID NetIDGoesHere
     Only valid for MS networks.
 
 ## INPUTS
